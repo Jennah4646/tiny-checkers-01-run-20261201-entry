@@ -95,7 +95,7 @@ def cc(y,ad,bk,bn):
   if cb>bl:
    bl=cb
  bw=max(cd)[0];bx=max(cd,key=lambda bb:bb[0]+( 15 if ce(bb[1],bw,bn)else 0))[1];return bw,bx
-def cf(y,ad,cg=30000,bn=0):
+def cf(y,ad,cg=20000,bn=0):
  global bp,bq,bs;bd=ao(y,ad)
  if not bd:
   return-a,None
@@ -116,7 +116,7 @@ def cf(y,ad,cg=30000,bn=0):
 def ce(bg,ch,bn):
  return aa(bg)if ch>100 else not aa(bg)if ch<-100 and bn>=20 else False
 def ci(cj,ck):
- y,ad,bn=u(cj);cl,bg=cf(y,ad,30000,bn);return "".join(chr(97+(cm%4)*2+(cm//4%2))+str(cm//4+1) for cm in bg)if bg else ck[0]
+ y,ad,bn=u(cj);cl,bg=cf(y,ad,20000,bn);return "".join(chr(97+(cm%4)*2+(cm//4%2))+str(cm//4+1) for cm in bg)if bg else ck[0]
 def cn(co,ab,cp):
  cq=U.Request( co+ab,J.dumps(cp).encode())
  try:
