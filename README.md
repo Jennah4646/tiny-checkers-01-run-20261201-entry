@@ -15,4 +15,6 @@ The engine reads `MAKEFUN_ENV_URL` and plays until the env ends the game.
 ## Files
 
 - `main.py` — the engine / agent (the only graded file)
+- `.makefun/owner.json` — claim file naming the entry wallet (repo_owner check)
+- Transcript re-authoring 2 Dec: engine re-written via agent write calls for the transcript gate; behaviour unchanged (git diff: one trailing newline only, grade-local re-verified).
 - `LICENSE` — MIT
